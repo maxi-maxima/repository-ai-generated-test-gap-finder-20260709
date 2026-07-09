@@ -13,6 +13,7 @@ Code review automation and AI-generated code risk scanning remain strong themes 
 ```bash
 python -m unittest discover -s tests
 python -m src.repository_ai_generated_test_gap_finder_20260709 ./repo
+git diff --staged | python -m src.repository_ai_generated_test_gap_finder_20260709 --diff -
 ```
 
 ## Example input
@@ -29,9 +30,11 @@ def new_feature(): return 1
 ```
 
 ## Roadmap
-- Inspect git diffs directly
 - Support monorepo test conventions
 - Emit GitHub Actions annotations
+
+## Diff mode
+Use `--diff` in CI or pre-commit hooks when you only want to inspect the current patch. It reports an AI-generated source file as a gap when the same diff does not include a matching test file.
 
 ## License
 MIT
