@@ -1,0 +1,10 @@
+[project]
+name = "repository-ai-generated-test-gap-finder-20260709"
+version = "0.1.0"
+description = "Finds likely AI-generated code changes that lack nearby tests by comparing source files and test filenames."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+
+[project.scripts]
+repository-ai-generated-test-gap-finder-20260709 = "src.repository_ai_generated_test_gap_finder_20260709:main"
